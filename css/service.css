@@ -1,0 +1,460 @@
+/* Main Service Card */
+.service-detail {
+    width: 80%;
+    margin: 40px auto;
+}
+
+.service-card {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    margin-bottom: 40px;
+}
+
+/* Use max-width: 50% for image, with fixed height for consistency */
+.service-image {
+    width: 50%;
+    max-width: 50%;
+    object-fit: cover;
+    /* or your preferred height */
+}
+
+/* Group containing service info and buttons */
+.service-group {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+
+/* Info section padding */
+.service-info {
+    flex: 1;
+    padding: 20px;
+}
+
+.service-info h1 {
+    margin-top: 0;
+    font-size: 28px;
+    color: #333;
+}
+
+.service-info p {
+    font-size: 16px;
+    color: #555;
+    margin: 8px 0;
+}
+
+.tags {
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.tags .tag {
+    background-color: #007bff;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 15px;
+    margin-right: 6px;
+    display: inline-block;
+}
+
+.service-description {
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #444;
+}
+
+.author-link {
+    color: #0077ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.author-link:hover {
+    text-decoration: underline;
+}
+
+/* Buttons container */
+.service-buttons {
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+/* Links wrapping buttons should take full width */
+.service-buttons a {
+    width: 40%;
+    text-decoration: none;
+    /* prevent link underline */
+}
+
+/* Button base styles */
+.buy-button,
+.chat-button,
+.edit-button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: inline-block;
+    text-align: center;
+}
+
+/* Buy and Edit buttons green */
+.buy-button,
+.edit-button {
+    color: white;
+    background-color: #28a745;
+}
+
+.buy-button:hover,
+.edit-button:hover {
+    background-color: #218838;
+}
+
+/* Chat button grey */
+.chat-button {
+    color: rgb(61, 55, 55);
+    background-color: #b4c7b9;
+}
+
+.chat-button:hover {
+    background-color: #8da092;
+}
+
+/* Comments Section */
+.comments-section {
+    margin-top: 2em;
+    padding: 1.5em;
+    background: #f9f9f9;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.comments-section h2 {
+    font-size: 1.5em;
+    margin-bottom: 1em;
+    color: #333;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 0.5em;
+}
+
+/* Individual Comment */
+.comment {
+    background: white;
+    border-radius: 12px;
+    padding: 1em;
+    margin-bottom: 1em;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.comment-author {
+    font-weight: bold;
+    margin-bottom: 0.3em;
+    color: #444;
+}
+
+.comment-text {
+    margin-bottom: 0.5em;
+    line-height: 1.5;
+}
+
+.comment-date {
+    font-size: 0.8em;
+    color: #888;
+}
+
+/* Comment Form */
+.comment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8em;
+    margin-top: 2em;
+}
+
+.comment-form textarea {
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 0.8em;
+    font-size: 1em;
+    min-height: 100px;
+    resize: vertical;
+    transition: border-color 0.2s;
+}
+
+.comment-form textarea:focus {
+    border-color: #4a90e2;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2);
+}
+
+.comment-form button {
+    align-self: flex-end;
+    background-color: #4a90e2;
+    color: white;
+    padding: 0.6em 1.2em;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.comment-form button:hover {
+    background-color: #357ab8;
+}
+
+/* Message for unauthorized users */
+.comment-note {
+    margin-top: 1em;
+    font-style: italic;
+    color: #777;
+}
+
+/* Container Styling for Edit Service Page */
+.edit-service-container {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading */
+.edit-service-container h2 {
+    font-size: 28px;
+    margin-bottom: 24px;
+    color: #333;
+    text-align: center;
+}
+
+/* Form Styling */
+.edit-service-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Label Styling */
+.edit-service-form label {
+    font-weight: 600;
+    color: #444;
+}
+
+/* Input and Textarea Styling */
+.edit-service-form input[type="text"],
+.edit-service-form input[type="number"],
+.edit-service-form input[type="file"],
+.edit-service-form textarea {
+    padding: 12px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+.edit-service-form input:focus,
+.edit-service-form textarea:focus {
+    border-color: #4e91fc;
+    outline: none;
+}
+
+/* Textarea Size */
+.edit-service-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Submit Button */
+.edit-service-form button {
+    background-color: #4e91fc;
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.edit-service-form button:hover {
+    background-color: #3578e5;
+}
+
+/* Category Selector Container */
+.category-selector {
+    position: relative;
+    width: 100%;
+}
+
+/* Category input */
+.category-input {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+/* Suggestions Dropdown */
+.suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 20;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-top: none;
+    max-height: 200px;
+    overflow-y: auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 0 0 8px 8px;
+}
+
+/* Suggestion Item */
+.suggestion-item {
+    padding: 12px 14px;
+    cursor: pointer;
+    font-size: 15px;
+    color: #333;
+}
+
+.suggestion-item:hover {
+    background-color: #f5f5f5;
+}
+
+/* Selected Categories */
+.selected-categories {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+    gap: 8px;
+}
+
+/* Category chip */
+.category-chip {
+    background-color: #e0ecff;
+    color: #1a4bcc;
+    border-radius: 20px;
+    padding: 6px 12px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+
+/* Remove category button (the 'x') */
+.category-chip .remove-category {
+    margin-left: 10px;
+    color: #d10000;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.average-rating {
+    margin-top: 15px;
+    font-size: 1.1rem;
+    color: #555;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.average-rating .stars-display,
+.comment-stars-display {
+    display: flex;
+    align-items: center;
+}
+
+.average-rating .star,
+.comment-stars-display .star {
+    color: #ccc;
+    font-size: 1.3rem;
+    cursor: default;
+}
+
+.average-rating .star.filled,
+.comment-stars-display .star.filled {
+    color: gold;
+}
+
+.average-rating .rating-value {
+    margin-left: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+
+
+.rating-stars {
+    display: inline-flex;
+    font-size: 1.8rem;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.rating-stars .star {
+    color: #ccc;
+    transition: color 0.2s;
+}
+
+.rating-stars .star.selected,
+.rating-stars .star:hover,
+.rating-stars .star:hover~.star {
+    color: gold;
+}
+
+
+.rating-stars:hover .star {
+    color: #ccc;
+}
+
+@media (max-width: 767px) {
+    .service-card {
+        flex-direction: column;
+    }
+
+    .service-image {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        /* keep aspect ratio */
+    }
+
+    .service-group {
+        width: 100%;
+    }
+
+    /* Optional: adjust padding/margin for better spacing */
+    .service-info {
+        padding: 15px 20px 30px 20px;
+    }
+
+    .service-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px 20px 20px 20px;
+    }
+
+    .service-buttons a,
+    .service-buttons button {
+        width: auto;
+        flex: 1 1 45%;
+        min-width: 140px;
+    }
+}

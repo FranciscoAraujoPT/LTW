@@ -1,0 +1,18 @@
+<?php
+declare(strict_types=1);
+
+require_once(__DIR__ . '/../utils/session.php');
+$session = new Session();
+
+require_once(__DIR__ . '/../database/connection.db.php');
+require_once(__DIR__ . '/../templates/common.tpl.php');
+
+$listOfCss = ["../css/styles.css"];
+$listOfScript = ["../js/login.js"];
+
+drawHead($listOfCss);
+drawHeader($session);
+drawLoginSignupForm($session);
+drawPrivacy();
+drawFooter($listOfScript);
+?>

@@ -1,0 +1,58 @@
+.contact-status-container {
+    max-width: 500px;
+    margin: 5rem auto;
+    padding: 2.5rem;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    transition: transform 0.3s ease-in-out;
+}
+
+.contact-status-container.success {
+    border-left: 6px solid #28a745;
+}
+
+.contact-status-container.failed {
+    border-left: 6px solid #dc354643;
+}
+
+.contact-status-container .icon img {
+    width: 30%;
+    margin-bottom: 20px;
+}
+
+.title-success {
+    color: #28a745;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.title-failed {
+    color: #dc3545;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.contact-status-container p {
+    font-size: 16px;
+    margin: 20px 0;
+}
+
+.contact-status-container .button {
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    height: 2.5rem;
+    border-radius: 8px;
+    font-weight: bold;
+    line-height: 2.5rem;
+    font-size: 1.25rem;
+    transition: background-color 0.2s ease;
+}
+
+.contact-status-container .button:hover {
+    background-color: #0056b3;
+}

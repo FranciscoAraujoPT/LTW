@@ -1,0 +1,91 @@
+@startuml
+
+' Set skin for cleaner visuals
+skinparam linetype ortho
+
+entity users {
+  *id : INTEGER <<PK>>
+  --
+  name : TEXT
+  username : TEXT
+  email : TEXT <<U>>
+  password : TEXT
+  avatar : VARCHAR
+  is_admin : INTEGER
+}
+
+entity services {
+  *id : INTEGER <<PK>>
+  --
+  title : VARCHAR
+  published : DATETIME
+  user_id : INTEGER <<FK>>
+  image : VARCHAR
+  price : DECIMAL(10,2)
+  introduction : TEXT
+  fulltext : TEXT
+}
+
+entity comments {
+  *id : INTEGER <<PK>>
+  --
+  user_id : INTEGER <<FK>>
+  service_id : INTEGER <<FK>>
+  text : TEXT
+  published : DATETIME
+  rating : INTEGER
+}
+
+entity chats {
+  *id : INTEGER <<PK>>
+  --
+  chat_id : TEXT
+  user1_id : INTEGER <<FK>>
+  user2_id : INTEGER <<FK>>
+}
+
+entity messages {
+  *id : INTEGER <<PK>>
+  --
+  chat_id : TEXT
+  sender_id : INTEGER <<FK>>
+  receiver_id : INTEGER <<FK>>
+  content : TEXT
+  sent_at : DATETIME
+}
+
+entity purchases {
+  *id : INTEGER <<PK>>
+  --
+  user_id : INTEGER <<FK>>
+  service_id : INTEGER <<FK>>
+  purchased_at : DATETIME
+  delivered : BOOLEAN
+}
+
+entity categories {
+  *id : INTEGER <<PK>>
+  --
+  name : TEXT <<U>>
+}
+
+entity service_categories {
+  *service_id : INTEGER <<FK>>
+  *category_id : INTEGER <<FK>>
+  --
+  PRIMARY KEY (service_id, category_id)
+}
+
+' Relationships
+users ||--o{ services : creates
+users ||--o{ comments : writes
+users ||--o{ chats : creates
+users ||--o{ messages : sends
+users ||--o{ purchases : makes
+services ||--o{ comments : has
+services ||--o{ purchases : has
+services ||--o{ service_categories : categorized
+categories ||--o{ service_categories : includes
+chats ||--o{ messages : contains
+
+@enduml

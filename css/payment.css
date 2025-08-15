@@ -1,0 +1,95 @@
+/* General reset for the page */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Centered container for success/fail status */
+.payment-status-container {
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Success status styling */
+.payment-status-container.success {
+    background-color: rgb(205, 245, 233);
+}
+
+.payment-status-container.failed {
+    background-color: rgb(244, 199, 196);
+}
+
+/* Icon styling */
+.icon {
+    margin-bottom: 2rem;
+    border-radius: 50%;
+    width: 10rem;
+    padding: 1rem;
+    height: 10rem;
+    background-color: white;
+}
+
+.icon img {
+    object-fit: contain;
+    height: 100%;
+}
+
+/* Title styling */
+h1 {
+    font-size: 24px;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+h1.title-success {
+    color: rgb(21, 58, 19)
+}
+
+h1.title-failed {
+    color: rgb(73, 27, 25)
+}
+
+/* Description paragraph styling */
+p {
+    font-size: 16px;
+}
+
+/* Button styling */
+.button {
+    padding: 1rem 2rem;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    min-width: 60%;
+    width: fit-content;
+    height: fit-content;
+}
+
+.button:hover {
+    background-color: #0056b3;
+}
